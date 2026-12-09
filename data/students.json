@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1001,
+        "name": "person_1",
+        "age": 20,
+        "major": "Artificial Intelligence",
+        "score": 85
+    },
+    {
+        "id": 1002,
+        "name": "person_2",
+        "age": 21,
+        "major": "History",
+        "score": 95
+    },
+    {
+        "id": 1003,
+        "name": "person_3",
+        "age": 19,
+        "major": "Data Science",
+        "score": 73
+    },
+    {
+        "id": 1008,
+        "name": "jwy",
+        "age": 31,
+        "major": "cs",
+        "score": 88
+    }
+]
