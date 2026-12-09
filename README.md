@@ -4,7 +4,6 @@
 
 A simple student management system developed using Python.
 
-This project was created as my first Python programming project.
 
 ## Features
 
@@ -20,12 +19,12 @@ This project was created as my first Python programming project.
 
 text
 StudentManagementSystem/
-├── main.py
-├── student.py
-├── student_statistics.py
-├── storage.py
-├── test_student.py
-├── README.md
+── main.py
+── student.py
+── student_statistics.py
+── storage.py
+── test_student.py
+── README.md
 └── data/
     └── students.json
 
