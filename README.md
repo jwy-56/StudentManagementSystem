@@ -15,17 +15,18 @@ A simple student management system developed using Python.
 - Calculate student statistics
 - Save and load data using JSON
 
+
 ## Project Structure
 
-text
 StudentManagementSystem/
-── main.py
-── student.py
-── student_statistics.py
-── storage.py
-── test_student.py
-── README.md
-└── data/
-    └── students.json
+
+main.py
+student.py
+student_statistics.py
+storage.py
+test_student.py
+README.md
+data/
+  students.json
 
 
